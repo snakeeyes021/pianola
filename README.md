@@ -16,6 +16,10 @@
 
 Instead of opening a full DAW just to find a take or audit an idea, Pianola provides fast acoustic scrubbing, quick section jumps, multi-track viewing, marquee selection, and direct drag-and-drop into DAWs and notation editors.
 
+![Pianola showing a day of Midikeep recordings on a piano roll, with the day's overview strip above](docs/screenshots/archive.png)
+
+*A day of Midikeep recordings. Silences between sections are collapsed; the strip at the top is the day's overview. (Demo recordings.)*
+
 ---
 
 ## Features
@@ -31,6 +35,10 @@ These features work with any standard `.mid` file opened via the file chooser, f
 * **Pedal Sustain Display:** Visual distinction between key presses and damper pedal (CC 64) resonance tails.
 * **Whole-Range & Per-Track Selection:** Click and drag to select a time range across all tracks, or in Multi-Track view (`Ctrl+T`) drag within a single track lane, drag across several lanes, or `Ctrl`-drag for fine-grained multi-track selection.
 * **Copy, Drag-and-Drop & Export:** Copy (`Ctrl+C`), drag out into DAWs (Bitwig, Reaper, Ardour), notation software, or file managers, or export directly to `.mid` files (`Ctrl+E`).
+
+![Pianola's multi-track view: piano, bass, strings and drums in separate lanes](docs/screenshots/multitrack.png)
+
+*Multi-Track view (`Ctrl+T`) of a four-track MIDI file. (Demo file.)*
 
 ### Midikeep Archive Companion
 When running on RedFoxOS or systems with the [Midikeep](https://github.com/snakeeyes021/redfox-os) recording daemon, Pianola automatically detects the archive (reading `data_dir` from `~/.config/midikeep/config.yaml` and falling back to `~/.local/share/midikeep/`) and provides extended history navigation:
