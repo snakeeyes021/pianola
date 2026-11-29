@@ -95,7 +95,7 @@ class PianolaApplication(Adw.Application):
             application_name='Pianola',
             application_icon='tech.redfoxlabs.Pianola',
             developer_name='Matthew Samson',
-            version='0.2.1',
+            version='0.2.2',
             translator_credits=_('translator-credits'),
             developers=['Matthew Samson'],
             copyright='© 2026 Matthew Samson'

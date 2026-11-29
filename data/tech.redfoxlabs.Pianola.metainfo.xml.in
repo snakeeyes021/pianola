@@ -40,6 +40,11 @@
   </branding>
 
   <releases>
+    <release version="0.2.2" date="2026-11-29">
+      <description>
+        <p>Ships the new app icon introduced in 0.2.1.</p>
+      </description>
+    </release>
     <release version="0.2.1" date="2026-11-29">
       <description>
         <p>A new app icon: the piano roll redrawn in the GNOME style.</p>
