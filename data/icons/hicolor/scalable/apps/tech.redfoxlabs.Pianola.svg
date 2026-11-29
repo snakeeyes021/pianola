@@ -1,133 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <defs>
-    <!-- Drop Shadow Filter -->
-    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
-      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.22"/>
-      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.15"/>
-    </filter>
-
-    <!-- Paper Gradient -->
-    <linearGradient id="paper-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFDF8"/>
-      <stop offset="40%" stop-color="#F7F1E5"/>
-      <stop offset="85%" stop-color="#EDE3D0"/>
-      <stop offset="100%" stop-color="#DFD4BE"/>
-    </linearGradient>
-
-    <!-- Spool Flange Brass Gradient -->
-    <linearGradient id="brass-flange" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C68A00"/>
-      <stop offset="30%" stop-color="#F6D32D"/>
-      <stop offset="70%" stop-color="#F5C211"/>
-      <stop offset="100%" stop-color="#996800"/>
-    </linearGradient>
-
-    <!-- Spool Cylinder Gradient -->
-    <linearGradient id="spool-cylinder" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5E3516"/>
-      <stop offset="25%" stop-color="#865223"/>
-      <stop offset="60%" stop-color="#633A19"/>
-      <stop offset="100%" stop-color="#3D210D"/>
-    </linearGradient>
-
-    <!-- Paper Roll Curl Shadow -->
-    <linearGradient id="top-curl-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#000000" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Perforation Hole Color -->
-    <linearGradient id="punch-fill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#18151D"/>
-      <stop offset="100%" stop-color="#282330"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Ambient Shadow for Whole Object -->
-  <g filter="url(#shadow)">
-    <!-- Paper Roll Sheet Body with Tapered Leader -->
-    <path d="M 26 24
-             L 102 24
-             L 102 88
-             L 64 114
-             L 26 88
-             Z"
-          fill="url(#paper-grad)"
-          stroke="#C7BAA2"
-          stroke-width="1"
-          stroke-linejoin="round"/>
-  </g>
-
-  <!-- Paper Inner Top Shadow under spool -->
-  <rect x="26" y="24" width="76" height="8" fill="url(#top-curl-shadow)"/>
-
-  <!-- Left/Right Paper Margins (vintage roll marginal score lines) -->
-  <line x1="30" y1="26" x2="30" y2="86" stroke="#D9CEBB" stroke-width="0.8" stroke-dasharray="2 2"/>
-  <line x1="98" y1="26" x2="98" y2="86" stroke="#D9CEBB" stroke-width="0.8" stroke-dasharray="2 2"/>
-
-  <!-- Tracker Line (Pianola Playhead bar across roll) -->
-  <rect x="25.5" y="58" width="77" height="2.5" fill="#E01B24" opacity="0.88" rx="0.5"/>
-  <line x1="26" y1="59.25" x2="102" y2="59.25" stroke="#FF7800" stroke-width="0.6" opacity="0.7"/>
-
-  <!-- Punched Note Perforations -->
-  <g fill="url(#punch-fill)">
-    <!-- Melody & Chord punch tracks -->
-    <!-- Column 1 -->
-    <rect x="34" y="33" width="3.5" height="12" rx="1.75"/>
-    <rect x="34" y="68" width="3.5" height="8" rx="1.75"/>
-
-    <!-- Column 2 -->
-    <rect x="41" y="42" width="3.5" height="5" rx="1.75"/>
-    <rect x="41" y="52" width="3.5" height="14" rx="1.75"/>
-
-    <!-- Column 3 -->
-    <rect x="48" y="30" width="3.5" height="19" rx="1.75"/>
-    <rect x="48" y="72" width="3.5" height="4" rx="1.75"/>
-
-    <!-- Column 4 (Overlapping tracker) -->
-    <rect x="55" y="46" width="3.5" height="18" rx="1.75"/>
-
-    <!-- Column 5 (Bass line / long sustain) -->
-    <rect x="62" y="35" width="3.5" height="28" rx="1.75"/>
-    <rect x="62" y="69" width="3.5" height="9" rx="1.75"/>
-
-    <!-- Column 6 -->
-    <rect x="69" y="54" width="3.5" height="15" rx="1.75"/>
-
-    <!-- Column 7 -->
-    <rect x="76" y="32" width="3.5" height="7" rx="1.75"/>
-    <rect x="76" y="44" width="3.5" height="10" rx="1.75"/>
-    <rect x="76" y="71" width="3.5" height="6" rx="1.75"/>
-
-    <!-- Column 8 -->
-    <rect x="83" y="38" width="3.5" height="24" rx="1.75"/>
-
-    <!-- Column 9 -->
-    <rect x="90" y="49" width="3.5" height="8" rx="1.75"/>
-    <rect x="90" y="63" width="3.5" height="11" rx="1.75"/>
-  </g>
-
-  <!-- Brass Eyelet / Pull Ring on Leader Point -->
-  <g filter="url(#shadow)">
-    <circle cx="64" cy="105" r="4.5" fill="url(#brass-flange)" stroke="#996800" stroke-width="0.8"/>
-    <circle cx="64" cy="105" r="2.2" fill="#BFAFA0" stroke="#785400" stroke-width="0.6"/>
-  </g>
-
-  <!-- Top Spool Assembly -->
-  <!-- Spool Cylinder Body -->
-  <rect x="18" y="16" width="92" height="13" rx="3" fill="url(#spool-cylinder)" stroke="#2D1809" stroke-width="0.8"/>
-  <!-- Spool Cylinder Highlight -->
-  <line x1="22" y1="17.5" x2="106" y2="17.5" stroke="#B5773A" stroke-width="0.8" opacity="0.6"/>
-
-  <!-- Left Flange (Brass endcap wheel) -->
-  <rect x="15" y="13" width="7" height="19" rx="2.5" fill="url(#brass-flange)" stroke="#785400" stroke-width="0.8"/>
-  <circle cx="18.5" cy="22.5" r="1.8" fill="#F6D32D" stroke="#996800" stroke-width="0.6"/>
-
-  <!-- Right Flange (Brass endcap wheel) -->
-  <rect x="106" y="13" width="7" height="19" rx="2.5" fill="url(#brass-flange)" stroke="#785400" stroke-width="0.8"/>
-  <circle cx="109.5" cy="22.5" r="1.8" fill="#F6D32D" stroke="#996800" stroke-width="0.6"/>
-
-  <!-- Paper curl highlight where paper leaves the roll -->
-  <line x1="26" y1="24.5" x2="102" y2="24.5" stroke="#FFFFFF" stroke-width="0.8" opacity="0.85"/>
+<defs><linearGradient id="g-pchin" gradientUnits="userSpaceOnUse" x1="0" y1="93.06" x2="0" y2="120"><stop offset="0" stop-color="#dfd4be"/><stop offset="1" stop-color="#c7baa2"/></linearGradient>
+<linearGradient id="g-paper" gradientUnits="userSpaceOnUse" x1="0" y1="23.26" x2="0" y2="117.99"><stop offset="0" stop-color="#fffdf8"/><stop offset="0.4" stop-color="#f7f1e5"/><stop offset="0.85" stop-color="#ede3d0"/><stop offset="1" stop-color="#dfd4be"/></linearGradient>
+<clipPath id="c-paper"><path d="M20.82 23.26 L107.18 23.26 L107.18 93.06 L64 117.99 L20.82 93.06 Z"/></clipPath>
+<linearGradient id="g-eye" gradientUnits="userSpaceOnUse" x1="0" y1="102.16" x2="0" y2="112.14"><stop offset="0" stop-color="#f8e45c"/><stop offset="1" stop-color="#e5a50a"/></linearGradient>
+<linearGradient id="g-rise" gradientUnits="userSpaceOnUse" x1="0" y1="27.57" x2="0" y2="33.23"><stop offset="0" stop-color="#8f8573" stop-opacity="0.45"/><stop offset="1" stop-color="#8f8573" stop-opacity="0"/></linearGradient>
+<linearGradient id="g-spool" gradientUnits="userSpaceOnUse" x1="0" y1="5.7" x2="0" y2="27.57"><stop offset="0" stop-color="#a56a3a"/><stop offset="0.3" stop-color="#c48651"/><stop offset="0.62" stop-color="#986a44"/><stop offset="1" stop-color="#63452c"/></linearGradient>
+<linearGradient id="g-flange" gradientUnits="userSpaceOnUse" x1="0" y1="-0.64" x2="0" y2="33.91"><stop offset="0" stop-color="#f6d32d"/><stop offset="0.3" stop-color="#f9f06b"/><stop offset="0.6" stop-color="#f5c211"/><stop offset="1" stop-color="#c88800"/></linearGradient>
+<linearGradient id="g-hub" gradientUnits="userSpaceOnUse" x1="0" y1="12.32" x2="0" y2="20.95"><stop offset="0" stop-color="#f5c211"/><stop offset="1" stop-color="#b07a00"/></linearGradient></defs>
+<path d="M20.82 93.06 L64 117.99 L107.18 93.06 L107.18 95.07 L64 120 L20.82 95.07 Z" fill="url(#g-pchin)"/>
+<path d="M20.82 23.26 L107.18 23.26 L107.18 93.06 L64 117.99 L20.82 93.06 Z" fill="url(#g-paper)"/>
+<path d="M20.82 93.06 L64 117.99 L107.18 93.06" fill="none" stroke="#fffdf8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M29.91 43.36 L29.91 51.14 A1.99 1.72 0 0 0 33.89 51.14 L33.89 43.36 A1.99 1.72 0 0 0 29.91 43.36 Z M29.91 76.08 L29.91 80.12 A1.99 1.72 0 0 0 33.89 80.12 L33.89 76.08 A1.99 1.72 0 0 0 29.91 76.08 Z M37.87 51.77 L37.87 53.01 A1.99 1.72 0 0 0 41.84 53.01 L41.84 51.77 A1.99 1.72 0 0 0 37.87 51.77 Z M37.87 61.12 L37.87 70.77 A1.99 1.72 0 0 0 41.84 70.77 L41.84 61.12 A1.99 1.72 0 0 0 37.87 61.12 Z M45.82 40.56 L45.82 54.88 A1.99 1.72 0 0 0 49.79 54.88 L49.79 40.56 A1.99 1.72 0 0 0 45.82 40.56 Z M45.82 79.82 L45.82 80.12 A1.99 1.72 0 0 0 49.79 80.12 L49.79 79.82 A1.99 1.72 0 0 0 45.82 79.82 Z M53.78 55.51 L53.78 68.9 A1.99 1.72 0 0 0 57.75 68.9 L57.75 55.51 A1.99 1.72 0 0 0 53.78 55.51 Z M61.73 45.23 L61.73 67.97 A1.99 1.72 0 0 0 65.7 67.97 L65.7 45.23 A1.99 1.72 0 0 0 61.73 45.23 Z M61.73 77.01 L61.73 81.99 A1.99 1.72 0 0 0 65.7 81.99 L65.7 77.01 A1.99 1.72 0 0 0 61.73 77.01 Z M69.68 62.99 L69.68 73.57 A1.99 1.72 0 0 0 73.66 73.57 L73.66 62.99 A1.99 1.72 0 0 0 69.68 62.99 Z M77.64 42.43 L77.64 45.53 A1.99 1.72 0 0 0 81.61 45.53 L81.61 42.43 A1.99 1.72 0 0 0 77.64 42.43 Z M77.64 53.64 L77.64 59.55 A1.99 1.72 0 0 0 81.61 59.55 L81.61 53.64 A1.99 1.72 0 0 0 77.64 53.64 Z M77.64 78.88 L77.64 81.05 A1.99 1.72 0 0 0 81.61 81.05 L81.61 78.88 A1.99 1.72 0 0 0 77.64 78.88 Z M85.59 48.04 L85.59 67.03 A1.99 1.72 0 0 0 89.56 67.03 L89.56 48.04 A1.99 1.72 0 0 0 85.59 48.04 Z M93.54 58.32 L93.54 62.36 A1.99 1.72 0 0 0 97.52 62.36 L97.52 58.32 A1.99 1.72 0 0 0 93.54 58.32 Z M93.54 71.41 L93.54 78.25 A1.99 1.72 0 0 0 97.52 78.25 L97.52 71.41 A1.99 1.72 0 0 0 93.54 71.41 Z M29.91 -1.51 L29.91 6.27 A1.99 1.72 0 0 0 33.89 6.27 L33.89 -1.51 A1.99 1.72 0 0 0 29.91 -1.51 Z M29.91 31.21 L29.91 35.25 A1.99 1.72 0 0 0 33.89 35.25 L33.89 31.21 A1.99 1.72 0 0 0 29.91 31.21 Z M37.87 6.9 L37.87 8.14 A1.99 1.72 0 0 0 41.84 8.14 L41.84 6.9 A1.99 1.72 0 0 0 37.87 6.9 Z M37.87 16.25 L37.87 25.9 A1.99 1.72 0 0 0 41.84 25.9 L41.84 16.25 A1.99 1.72 0 0 0 37.87 16.25 Z M45.82 -4.31 L45.82 10.01 A1.99 1.72 0 0 0 49.79 10.01 L49.79 -4.31 A1.99 1.72 0 0 0 45.82 -4.31 Z M45.82 34.95 L45.82 35.25 A1.99 1.72 0 0 0 49.79 35.25 L49.79 34.95 A1.99 1.72 0 0 0 45.82 34.95 Z M53.78 10.64 L53.78 24.03 A1.99 1.72 0 0 0 57.75 24.03 L57.75 10.64 A1.99 1.72 0 0 0 53.78 10.64 Z M61.73 0.36 L61.73 23.09 A1.99 1.72 0 0 0 65.7 23.09 L65.7 0.36 A1.99 1.72 0 0 0 61.73 0.36 Z M61.73 32.14 L61.73 37.12 A1.99 1.72 0 0 0 65.7 37.12 L65.7 32.14 A1.99 1.72 0 0 0 61.73 32.14 Z M69.68 18.12 L69.68 28.7 A1.99 1.72 0 0 0 73.66 28.7 L73.66 18.12 A1.99 1.72 0 0 0 69.68 18.12 Z M77.64 -2.45 L77.64 0.66 A1.99 1.72 0 0 0 81.61 0.66 L81.61 -2.45 A1.99 1.72 0 0 0 77.64 -2.45 Z M77.64 8.77 L77.64 14.68 A1.99 1.72 0 0 0 81.61 14.68 L81.61 8.77 A1.99 1.72 0 0 0 77.64 8.77 Z M77.64 34.01 L77.64 36.18 A1.99 1.72 0 0 0 81.61 36.18 L81.61 34.01 A1.99 1.72 0 0 0 77.64 34.01 Z M85.59 3.16 L85.59 22.16 A1.99 1.72 0 0 0 89.56 22.16 L89.56 3.16 A1.99 1.72 0 0 0 85.59 3.16 Z M93.54 13.45 L93.54 17.49 A1.99 1.72 0 0 0 97.52 17.49 L97.52 13.45 A1.99 1.72 0 0 0 93.54 13.45 Z M93.54 26.53 L93.54 33.38 A1.99 1.72 0 0 0 97.52 33.38 L97.52 26.53 A1.99 1.72 0 0 0 93.54 26.53 Z" fill="#241f31" clip-path="url(#c-paper)"/>
+<g fill="#cfc2a8" clip-path="url(#c-paper)"><rect x="24.73" y="22.26" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="22.26" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="26.75" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="26.75" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="31.23" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="31.23" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="35.72" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="35.72" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="40.21" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="40.21" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="44.69" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="44.69" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="49.18" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="49.18" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="53.67" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="53.67" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="58.16" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="58.16" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="62.64" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="62.64" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="67.13" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="67.13" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="71.62" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="71.62" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="76.1" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="76.1" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="80.59" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="80.59" width="1.27" height="2.24" rx="0.63"/><rect x="24.73" y="85.08" width="1.27" height="2.24" rx="0.63"/><rect x="102" y="85.08" width="1.27" height="2.24" rx="0.63"/></g>
+<rect x="20.82" y="64.64" width="86.36" height="2.99" fill="#e01b24"/>
+<path d="M58.24 107.15 L58.24 108.01 A5.76 4.99 0 0 0 69.76 108.01 L69.76 107.15 A5.76 4.99 0 0 1 58.24 107.15 Z" fill="#c88800"/>
+<path d="M58.24 107.15 A5.76 4.99 0 1 0 69.76 107.15 A5.76 4.99 0 1 0 58.24 107.15 Z M61.24 107.15 A2.76 2.39 0 1 0 66.76 107.15 A2.76 2.39 0 1 0 61.24 107.15 Z" fill="url(#g-eye)" fill-rule="evenodd"/>
+<ellipse cx="64" cy="107.15" rx="2.76" ry="2.39" fill="#c7baa2"/>
+<rect x="20.82" y="27.57" width="86.36" height="5.65" fill="url(#g-rise)"/>
+<rect x="17.37" y="5.7" width="93.26" height="21.88" fill="url(#g-spool)"/>
+<rect x="10.46" y="-0.64" width="6.91" height="34.54" rx="1.44" fill="url(#g-flange)"/>
+<rect x="8.16" y="12.32" width="2.3" height="8.64" fill="url(#g-hub)"/>
+<rect x="110.63" y="-0.64" width="6.91" height="34.54" rx="1.44" fill="url(#g-flange)"/>
+<rect x="117.54" y="12.32" width="2.3" height="8.64" fill="url(#g-hub)"/>
 </svg>

@@ -40,6 +40,11 @@
   </branding>
 
   <releases>
+    <release version="0.2.1" date="2026-11-29">
+      <description>
+        <p>A new app icon: the piano roll redrawn in the GNOME style.</p>
+      </description>
+    </release>
     <release version="0.2.0" date="2026-11-04">
       <description>
         <p>Per-track selection and a much better drag-out into DAWs and notation programs:</p>
